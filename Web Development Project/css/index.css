@@ -1,0 +1,192 @@
+:root {
+    --primary-color: #076342;
+    --secondary-color: #EDFFF1;
+    --tertiary-color: #7BB380;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Consolas;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+h2 {
+    font-size: 1.96rem;
+}
+
+.topbar {
+    background-color: var(--secondary-color);
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 12px solid var(--tertiary-color);
+}
+
+.logo {
+    color: var(--primary-color);
+    padding: 2rem;
+    font-size: 4rem;
+    margin: 0;
+}
+
+nav {
+    max-width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    line-height: 0.1;
+    box-sizing: border-box;
+}
+
+nav a {
+    white-space: normal;
+}
+
+.navigation {
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+    padding-right: 2rem;
+    font-size: 1.5rem;
+    color: var(--primary-color);
+}
+
+a {
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.navigation a {
+    color: var(--primary-color);
+}
+
+.navigation a:hover {
+    color: var(--tertiary-color);
+}
+
+.heroimage {
+    width: 100%;
+    height: 500px;
+    filter: opacity(30%);
+
+    object-fit: cover;
+    display: block;
+}
+
+.imagesection {
+    position: relative;
+    width: 100%;
+    height: 500px;
+}
+
+.overlaytext {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--primary-color);
+    font-weight: bold;
+    font-size: 4rem;
+    text-align: center;
+    padding: 100px;
+}
+
+.places {
+    border-top: 12px solid var(--tertiary-color);
+    padding: 2rem;
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+    flex: 1;
+}
+
+ul {
+    list-style-type: square;
+}
+
+li {
+    font-weight: bold;
+    line-height: 1.5;
+    font-size: 2rem;
+}
+
+li ul {
+    list-style-type: disc;
+}
+
+li li {
+    font-weight: normal;
+    font-size: 1rem;
+}
+
+.activitycontainer {
+    width: 90%;
+    margin: auto;
+    overflow: auto;
+}
+
+.activities {
+    border-top: 1.4rem solid var(--tertiary-color);
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+    padding: 2rem;
+    flex: 1;
+}
+
+.activitycard {
+    float: left;
+    width: 31%;
+    margin: 1%;
+    box-sizing: border-box;
+    background-color: white;
+    border: 6px solid var(--tertiary-color);
+    border-radius: 2rem;
+    padding: 1.3rem;
+}
+
+.activitycard img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.activitycard h3 {
+    text-align: center;
+    font-size: 24px;
+}
+
+.activitycard a {
+    color: var(--primary-color);
+}
+
+.activitycard a:hover {
+    color: var(--tertiary-color);
+}
+
+.bottombar {
+    height: 75px;
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-top: auto;
+}
+
+.bottombar p {
+    margin: 0;
+    line-height: 1.5;
+}
+
+.bottombar a {
+    color: var(--secondary-color);
+}
+
+.bottombar a:hover {
+    color: var(--tertiary-color);
+}
