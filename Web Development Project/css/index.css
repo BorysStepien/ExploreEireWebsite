@@ -76,7 +76,22 @@ a {
     display: block;
 }
 
+.infoHero {
+    width: 100%;
+    height: 500px;
+    filter: opacity(30%);
+
+    object-fit: cover;
+    display: block;
+}
+
 .imagesection {
+    position: relative;
+    width: 100%;
+    height: 500px;
+}
+
+.infoimagesection {
     position: relative;
     width: 100%;
     height: 500px;
@@ -113,6 +128,10 @@ li {
     font-size: 2rem;
 }
 
+.tips li {
+    all: revert;
+}
+
 li ul {
     list-style-type: disc;
 }
@@ -136,15 +155,92 @@ li li {
     flex: 1;
 }
 
+.informationclass {
+    border-top: 1.4rem solid var(--tertiary-color);
+    border-bottom: 1.4rem solid var(--tertiary-color);
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+    padding: 2rem;
+    flex: 1;
+}
+
 .activitycard {
     float: left;
     width: 31%;
     margin: 1%;
     box-sizing: border-box;
-    background-color: white;
+    background-color: ##ff0044;
     border: 6px solid var(--tertiary-color);
     border-radius: 2rem;
     padding: 1.3rem;
+}
+
+.passportcard {
+    float: left;
+    width: 48%;
+    height: 25rem;
+    margin: 1%;
+    box-sizing: border-box;
+    background-color: ##ff0044;
+    border: 6px solid var(--tertiary-color);
+    padding: 1.3rem;
+}
+
+.visascard {
+    float: right;
+    width: 48%;
+    height: 25rem;
+    margin: 1%;
+    box-sizing: border-box;
+    background-color: ##ff0044;
+    border: 6px solid var(--tertiary-color);
+    padding: 1.3rem;
+}
+
+.tips {
+    border-bottom: 1.4rem solid var(--tertiary-color);
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    padding: 2rem;
+    flex: 1;
+}
+
+.infotable {
+    border-bottom: 1.4rem solid var(--tertiary-color);
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+    padding: 2rem;
+    flex: 1;
+}
+
+.infotable table {
+    width: 80%;
+    height: 30rem;
+    margin: auto;
+    border-collapse: collapse;
+    border: 0.3rem solid var(--primary-color);
+}
+
+.infotable td {
+    margin: auto;
+    border-collapse: collapse;
+    padding: 1rem;
+    border: 0.3rem solid var(--primary-color);
+}
+
+.infotable th {
+    margin: auto;
+    border-collapse: collapse;
+    border: 0.3rem solid var(--primary-color);
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    padding: 1rem;
+}
+
+.infocentered {
+    text-align: center;
+    font-weight: bold;
+    font-size: 1.2rem;
 }
 
 .activitycard img {
