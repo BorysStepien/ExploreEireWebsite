@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Explore &#201;ire</title>
+    <meta charset='utf-8'>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="css/index.css">
+    <meta name="description" content="A website about tourism in Ireland. This website will help tourists find out what to do in Ireland, where to stay, and important travel information. This page displays a planning form used to give users a roadmap for their trip.">
+    <meta name="keywords" content="Tourists, Ireland, tourism, holidays, irish holidays, irish, Dublin, Tralee, Vacation, planning, form, holiday, roadmap">
+    <meta name="author" content="Borys Stepien">
+  </head>
+  <body>
+    <header class="topbar" id="top">
+        <h1 class="logo">Explore &#201;ire</h1>
+        <nav class="navigation">
+          <a href="index.html">Home</a>
+          <p> &#x2022; </p>
+          <a href="accomodation.html">Accomodation</a>
+          <p> &#x2022; </p>
+          <a href="info.html">Information</a>
+          <p> &#x2022; </p>
+          <a href="planningform.html">Plan Your Trip</a>
+          <p> &#x2022; </p>
+          <a href="sitemap.html">Sitemap</a>
+        </nav>
+    </header>
+    <div class="formimagesection">
+        <img src="images/formHero.jpg" class="formHero" alt="A wide, open shot of the irish sunset. A cliffside can be seen next to a wide ocean.">
+        <!-- Image taken from Rad Limerick (24 August 2018) Available At: https://www.radlimerick.com/day-trips-from-limerick/ (Accessed: 4 December 2026) -->
+        <div class="overlaytext">
+            <p>Plan your trip.</p>
+        </div>
+    </div>
+    <div class="informationclass">
+        <h2 class="hotelsubheading">Use our planning form to create your perfect holiday plan!</h2>
+    </div>
+    <main class="theform">
+        <form method="post" action= "mailto:T00301975@mymtu.ie?subject=HolidayPlan" enctype="text/plain" class="mainform">
+        <fieldset class="personalform">
+            <legend>Personal Information</legend>
+                <label>Name: </label> 
+                <input name="name" type="text" size="30" maxlength="20" placeholder="Enter your full name." autofocus><br>
+                <label>Email: </label> 
+                <input name="email" type="email" size="30" maxlength="20" placeholder="Enter your email."><br>
+                <label>Phone Number: </label> 
+                <input name="phone" type="tel" size="30" maxlength="20" placeholder="Enter your phone number."><br>
+                <label>Date of Birth: </label> 
+                <input name="DOB" type="date"><br>
+                <label>Age: </label> 
+                <input name="age" type="number" placeholder="Enter your current age."><br>
+            </fieldset>
+        <fieldset class="activityform">
+            <legend>Holiday Details</legend>
+            <label><b>Where would you like to go?</b></label><br>
+            <select name="county">
+            <optgroup label="Leinster">
+                <option value="Carlow"> Carlow </option>
+                <option value="Dublin"> Dublin </option>
+                <option value="Kildare"> Kildare </option>
+                <option value="Kilkenny"> Kilkenny </option>
+                <option value="Laois"> Laois </option>
+                <option value="Longford"> Longford </option>
+                <option value="Louth"> Louth </option>
+                <option value="Meath"> Meath </option>
+                <option value="Offaly"> Offaly </option>
+                <option value="Westmeath"> Westmeath </option>
+                <option value="Wexford"> Wexford </option>
+                <option value="Wicklow"> Wicklow </option>
+            </optgroup>
+            <optgroup label="Munster">
+                <option value="Clare"> Clare </option>
+                <option value="Cork"> Cork </option>
+                <option value="Kerry"> Kerry </option>
+                <option value="Limerick"> Limerick </option>
+                <option value="Tipperary"> Tipperary </option>
+                <option value="Waterford"> Waterford </option>
+            </optgroup>
+            <optgroup label="Connacht">
+                <option value="Carlow"> Galway </option>
+                <option value="Dublin"> Leitrim </option>
+                <option value="Kildare"> Mayo </option>
+                <option value="Kilkenny"> Roscommon </option>
+                <option value="Laois"> Sligo </option>
+            </optgroup>
+            <optgroup label="Ulster">
+                <option value="Antrim"> Antrim </option>
+                <option value="Armagh"> Armagh </option>
+                <option value="Cavan"> Cavan </option>
+                <option value="Donegal"> Donegal </option>
+                <option value="Down"> Down </option>
+                <option value="Fermanagh"> Fermanagh </option>
+                <option value="Londonderry"> Londonderry </option>
+                <option value="Monaghan"> Monaghan </option>
+                <option value="Tyrone"> Tyrone </option>
+            </optgroup>
+            </select><br><br>
+            <label><b>What kind of holiday do you prefer?</b></label><br>
+            <input name="holidaytype" id="c" value="city" type="radio">
+            <label for="c">City </label><br>
+            <input name="holidaytype" id="a" value="adventure" type="radio">
+            <label for="a">Adventure </label><br>
+            <input name="holidaytype" id="l" value="luxury" type="radio">
+            <label for="l">Luxury </label><br>
+            <input name="holidaytype" id="ca" value="camping" type="radio">
+            <label for="ca">Camping </label><br><br>
+            <label><b>What activities do you want to do?</b></label><br>
+            <input name="holidayactivities" id="active1" value="landmarks" type="checkbox">
+            <label for="active1">Visit Landmarks </label><br>
+            <input name="holidayactivities" id="active2" value="sightseeing" type="checkbox">
+            <label for="active2">Sightseeing </label><br>
+            <input name="holidayactivities" id="active3" value="themepark" type="checkbox">
+            <label for="active3">Visiting Theme Parks </label><br>
+            <input name="holidayactivities" id="active4" value="hiking" type="checkbox">
+            <label for="active4">Hiking </label><br><br>
+            <label><b>What is your budget? </b></label><br>
+            <input name="budget" type="number"><br>
+        </fieldset>
+        <fieldset class="formextras">  
+            <legend>Additional Information</legend>
+            <label for="travel">If you have a document of any travel plans you have, you can upload it here. </label><br>
+            <input type="file" id="travel" name="document" size="50"><br><br><br>
+            <label>Additional Information: </label> 
+            <textarea name="comments" rows=5 cols=65 maxlength="300"></textarea><br><br>
+            <input name="Submit" type="submit">
+            <input name="startover" type="reset">
+        </fieldset>
+        </form>
+    </main>
+    <footer class="bottombar">
+      <p>
+          Have a question?
+          <b><a href="mailto:T00301975@mymtu.ie">Contact us by Email</a></b>
+          <br>
+          <a href="#top">Back to top</a>
+      </p>
+  </footer>
+  </body>
+</html>

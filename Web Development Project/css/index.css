@@ -1,160 +1,247 @@
+/* Github Link: */
 :root {
     --primary-color: #076342;
     --secondary-color: #EDFFF1;
     --tertiary-color: #7BB380;
 }
-
 body {
     margin: 0;
     padding: 0;
     font-family: Consolas;
     min-height: 100vh;
     display: flex;
-    flex-direction: column;
+    flex-direction: column; /* Modified to use column instead of row-reverse from the original code referenced below */
+    /* W3Schools (n.d.) CSS flex-direction Property Available At: https://www.w3schools.com/cssref/css3_pr_flex-direction.php (Accessed: 4 December 2026) */
+    background-color: var(--secondary-color);
 }
-
 h2 {
     font-size: 1.96rem;
 }
-
 .topbar {
     background-color: var(--secondary-color);
     display: flex;
-    justify-content: space-between;
+    justify-content: space-between; /* Modified to use space-between instead of center from the original code referenced below */
+    /* W3Schools (n.d.) CSS justify-content Property Available At: https://www.w3schools.com/cssref/css3_pr_justify-content.php (Accessed: 4 December 2026) */
     border-bottom: 12px solid var(--tertiary-color);
 }
-
 .logo {
     color: var(--primary-color);
     padding: 2rem;
     font-size: 4rem;
     margin: 0;
 }
-
 nav {
     max-width: 100%;
     display: flex;
+    /* W3Schools (n.d.) CSS flex-direction Property Available At: https://www.w3schools.com/cssref/css3_pr_flex-direction.php (Accessed: 4 December 2026) */
     flex-wrap: wrap;
+    /* W3Schools (n.d.) CSS flex-wrap Property Available At: https://www.w3schools.com/cssref/css3_pr_flex-wrap.php (Accessed: 4 December 2026) */
     justify-content: center;
+    /* W3Schools (n.d.) CSS justify-content Property Available At: https://www.w3schools.com/cssref/css3_pr_justify-content.php (Accessed: 4 December 2026) */
     gap: 10px;
     line-height: 0.1;
-    box-sizing: border-box;
 }
-
-nav a {
-    white-space: normal;
-}
-
 .navigation {
-    display: flex;
     gap: 2rem;
+    display: flex;
+    /* W3Schools (n.d.) CSS flex-direction Property Available At: https://www.w3schools.com/cssref/css3_pr_flex-direction.php (Accessed: 4 December 2026) */
     align-items: center;
+    /* W3Schools (n.d.) CSS align-items Property Available At: https://www.w3schools.com/cssref/css3_pr_align-items.php (Accessed: 4 December 2026) */
     padding-right: 2rem;
     font-size: 1.5rem;
     color: var(--primary-color);
 }
-
 a {
     font-weight: bold;
     text-decoration: none;
 }
-
 .navigation a {
     color: var(--primary-color);
 }
-
 .navigation a:hover {
     color: var(--tertiary-color);
 }
-
 .heroimage {
     width: 100%;
     height: 500px;
     filter: opacity(30%);
-
     object-fit: cover;
-    display: block;
+    /* W3Schools (n.d.) CSS object-fit Property Available At: https://www.w3schools.com/cssref/css3_pr_object-fit.php (Accessed: 4 December 2026) */
 }
-
 .infoHero {
     width: 100%;
     height: 500px;
     filter: opacity(30%);
-
     object-fit: cover;
-    display: block;
+    /* W3Schools (n.d.) CSS object-fit Property Available At: https://www.w3schools.com/cssref/css3_pr_object-fit.php (Accessed: 4 December 2026) */
 }
-
+.formHero {
+    width: 100%;
+    height: 500px;
+    filter: opacity(30%);
+    object-fit: cover;
+    /* W3Schools (n.d.) CSS object-fit Property Available At: https://www.w3schools.com/cssref/css3_pr_object-fit.php (Accessed: 4 December 2026) */
+}
+.theform {
+    background-color: var(--secondary-color);
+    padding: 1rem;
+    color: var(--primary-color);
+    line-height: 1.5;
+    padding-left: 7%;
+    padding-right: 7%;
+}
+.accoHero {
+    width: 100%;
+    height: 500px;
+    filter: opacity(30%);
+    object-fit: cover;
+    /* W3Schools (n.d.) CSS object-fit Property Available At: https://www.w3schools.com/cssref/css3_pr_object-fit.php (Accessed: 4 December 2026) */
+}
 .imagesection {
     position: relative;
+    /* W3Schools (n.d.) CSS position Property Available At: https://www.w3schools.com/cssref/pr_class_position.php (Accessed: 4 December 2026) */
     width: 100%;
     height: 500px;
 }
-
 .infoimagesection {
     position: relative;
+    /* W3Schools (n.d.) CSS position Property Available At: https://www.w3schools.com/cssref/pr_class_position.php (Accessed: 4 December 2026) */
     width: 100%;
     height: 500px;
 }
-
+.formimagesection {
+    position: relative;
+    /* W3Schools (n.d.) CSS position Property Available At: https://www.w3schools.com/cssref/pr_class_position.php (Accessed: 4 December 2026) */
+    width: 100%;
+    height: 500px;
+}
+legend {
+    font-size: 2rem;
+    font-weight: bold;
+    padding: 5px;
+}
+.accoimagesection {
+    position: relative;
+    /* W3Schools (n.d.) CSS position Property Available At: https://www.w3schools.com/cssref/pr_class_position.php (Accessed: 4 December 2026) */
+    width: 100%;
+    height: 500px;
+    border-bottom: 12px solid var(--tertiary-color);
+}
+.hotelsubheading {
+    color: var(--primary-color);
+    text-align: center;
+}
+.Hotels {
+    background-color: var(--primary-color);
+    border-top: 12px solid var(--tertiary-color);
+}
+.hotelimage {
+    float: right;
+    margin-left: 1rem;
+    margin-right: 1rem;
+    border: 4px solid var(--tertiary-color);
+}
+.Hotels h2, .Hotels h3, .Hotels h4, .Hotels p {
+    color: var(--secondary-color);
+    padding-left: 1rem;
+}
+.hotel1 {
+    border-bottom: 12px solid var(--tertiary-color);
+    padding-bottom: 2rem;
+}
+.hotel2 {
+    border-bottom: 12px solid var(--tertiary-color);
+    padding-bottom: 2rem;
+}
+.hotel3 {
+    border-bottom: 12px solid var(--tertiary-color);
+    padding-bottom: 2rem;
+}
+.hotel4 {
+    border-bottom: 12px solid var(--tertiary-color);
+    padding-bottom: 2rem;
+}
+.accomodationclass {
+    background-color: var(--secondary-color);
+}
 .overlaytext {
     position: absolute;
-    inset: 0;
+    /* W3Schools (n.d.) CSS position Property Available At: https://www.w3schools.com/cssref/pr_class_position.php (Accessed: 4 December 2026) */
+    inset: 0; /* Modified to be set to 0 from the original code referenced below*/
+    /* W3Schools (n.d.) CSS inset Property Available At: https://www.w3schools.com/cssref/css_pr_inset.php (Accessed: 4 December 2026) */
     display: flex;
+    /* W3Schools (n.d.) CSS flex-direction Property Available At: https://www.w3schools.com/cssref/css3_pr_flex-direction.php (Accessed: 4 December 2026) */
     justify-content: center;
+    /* W3Schools (n.d.) CSS justify-content Property Available At: https://www.w3schools.com/cssref/css3_pr_justify-content.php (Accessed: 4 December 2026) */
     align-items: center;
+    /* W3Schools (n.d.) CSS align-items Property Available At: https://www.w3schools.com/cssref/css3_pr_align-items.php (Accessed: 4 December 2026) */
     color: var(--primary-color);
     font-weight: bold;
     font-size: 4rem;
     text-align: center;
     padding: 100px;
 }
-
+.sitemap {
+    background-color: var(--secondary-color);
+    padding: 1rem;
+    border-bottom: 12px solid var(--tertiary-color);
+    color: var(--primary-color);
+}
+.sitemap a {
+    color: var(--primary-color);
+}
+.sitemap a:hover {
+    color: var(--tertiary-color);
+}
+.sitemap li {
+    font-size: 1.5rem;
+    list-style-type: none;
+}
+.sitemap li li {
+    font-size: 1rem;
+    list-style-type: disc;
+}
 .places {
     border-top: 12px solid var(--tertiary-color);
     padding: 2rem;
     background-color: var(--secondary-color);
     color: var(--primary-color);
     flex: 1;
+    /* W3Schools (n.d.) CSS flex Property Available At: https://www.w3schools.com/cssref/css3_pr_flex.php (Accessed: 4 December 2026) */
 }
-
 ul {
     list-style-type: square;
 }
-
 li {
     font-weight: bold;
     line-height: 1.5;
     font-size: 2rem;
 }
-
 .tips li {
     all: revert;
+    /* Mozilla (10 November 2026) revert CSS keyword Available At: https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/revert (Accessed: 4 December 2026) */
 }
-
 li ul {
     list-style-type: disc;
 }
-
 li li {
     font-weight: normal;
     font-size: 1rem;
 }
-
 .activitycontainer {
     width: 90%;
     margin: auto;
     overflow: auto;
+    /* W3Schools (n.d.) CSS The overflow Property Available At: https://www.w3schools.com/css/css_overflow.asp (Accessed: 4 December 2026) */
 }
-
 .activities {
     border-top: 1.4rem solid var(--tertiary-color);
     background-color: var(--secondary-color);
     color: var(--primary-color);
     padding: 2rem;
     flex: 1;
+    /* W3Schools (n.d.) CSS flex Property Available At: https://www.w3schools.com/cssref/css3_pr_flex.php (Accessed: 4 December 2026) */
 }
-
 .informationclass {
     border-top: 1.4rem solid var(--tertiary-color);
     border-bottom: 1.4rem solid var(--tertiary-color);
@@ -162,57 +249,53 @@ li li {
     color: var(--primary-color);
     padding: 2rem;
     flex: 1;
+    /* W3Schools (n.d.) CSS flex Property Available At: https://www.w3schools.com/cssref/css3_pr_flex.php (Accessed: 4 December 2026) */
 }
-
 .activitycard {
     float: left;
     width: 31%;
     margin: 1%;
-    box-sizing: border-box;
+    box-sizing: border-box; /* Height has been removed and width has been modified from the original code referenced below. */
+    /* W3Schools (n.d.) CSS Box Sizing Available At: https://www.w3schools.com/css/css3_box-sizing.asp (Accessed: 4 December 2026) */
     background-color: ##ff0044;
     border: 6px solid var(--tertiary-color);
     border-radius: 2rem;
     padding: 1.3rem;
 }
-
 .passportcard {
     float: left;
     width: 48%;
-    height: 25rem;
+    min-height: 25rem;
     margin: 1%;
-    box-sizing: border-box;
+    box-sizing: border-box; /* Height and width have been modified from the original code referenced below. */
+    /* W3Schools (n.d.) CSS Box Sizing Available At: https://www.w3schools.com/css/css3_box-sizing.asp (Accessed: 4 December 2026) */
     background-color: ##ff0044;
     border: 6px solid var(--tertiary-color);
     padding: 1.3rem;
 }
-
 .visascard {
     float: right;
     width: 48%;
-    height: 25rem;
+    min-height: 25rem;
     margin: 1%;
-    box-sizing: border-box;
+    box-sizing: border-box; /* Height and width have been modified from the original code referenced below. */
+    /* W3Schools (n.d.) CSS Box Sizing Available At: https://www.w3schools.com/css/css3_box-sizing.asp (Accessed: 4 December 2026) */
     background-color: ##ff0044;
     border: 6px solid var(--tertiary-color);
     padding: 1.3rem;
 }
-
 .tips {
     border-bottom: 1.4rem solid var(--tertiary-color);
     background-color: var(--primary-color);
     color: var(--secondary-color);
     padding: 2rem;
-    flex: 1;
 }
-
 .infotable {
     border-bottom: 1.4rem solid var(--tertiary-color);
     background-color: var(--secondary-color);
     color: var(--primary-color);
     padding: 2rem;
-    flex: 1;
 }
-
 .infotable table {
     width: 80%;
     height: 30rem;
@@ -220,14 +303,12 @@ li li {
     border-collapse: collapse;
     border: 0.3rem solid var(--primary-color);
 }
-
 .infotable td {
     margin: auto;
     border-collapse: collapse;
     padding: 1rem;
     border: 0.3rem solid var(--primary-color);
 }
-
 .infotable th {
     margin: auto;
     border-collapse: collapse;
@@ -236,53 +317,48 @@ li li {
     color: var(--secondary-color);
     padding: 1rem;
 }
-
 .infocentered {
     text-align: center;
     font-weight: bold;
     font-size: 1.2rem;
 }
-
 .activitycard img {
     width: 100%;
     height: 300px;
     object-fit: cover;
+    /* W3Schools (n.d.) CSS object-fit Property Available At: https://www.w3schools.com/cssref/css3_pr_object-fit.php (Accessed: 4 December 2026) */
     border-radius: 10px;
 }
-
 .activitycard h3 {
     text-align: center;
     font-size: 24px;
 }
-
 .activitycard a {
     color: var(--primary-color);
 }
-
 .activitycard a:hover {
     color: var(--tertiary-color);
 }
-
 .bottombar {
     height: 75px;
     background-color: var(--primary-color);
     color: var(--secondary-color);
     display: flex;
+    /* W3Schools (n.d.) CSS flex-direction Property Available At: https://www.w3schools.com/cssref/css3_pr_flex-direction.php (Accessed: 4 December 2026) */
     justify-content: center;
+    /* W3Schools (n.d.) CSS justify-content Property Available At: https://www.w3schools.com/cssref/css3_pr_justify-content.php (Accessed: 4 December 2026) */
     align-items: center;
+    /* W3Schools (n.d.) CSS align-items Property Available At: https://www.w3schools.com/cssref/css3_pr_align-items.php (Accessed: 4 December 2026) */
     text-align: center;
     margin-top: auto;
 }
-
 .bottombar p {
     margin: 0;
     line-height: 1.5;
 }
-
 .bottombar a {
     color: var(--secondary-color);
 }
-
 .bottombar a:hover {
     color: var(--tertiary-color);
 }
